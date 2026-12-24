@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# FPGA build artifacts
+*.bit
+*.bin
+*.ltx
+*.xsa
+*.runs/
+*.cache/
+*.ip_user_files/
+*.sim/
+*.srcs/*/ip/
+*.gen/
+vivado*.jou
+vivado*.log
+.Xil/
+impl_1/
+synth_1/
+
+# Training / ML
+*.ckpt
+*.pth
+*.onnx
+*.pt
+datasets/
+*.h5
+
+# OS
+.DS_Store
+Thumbs.db
